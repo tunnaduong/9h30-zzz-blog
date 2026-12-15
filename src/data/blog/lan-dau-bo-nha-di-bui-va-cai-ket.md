@@ -3,7 +3,7 @@ title: Hà Nội Chu Du Kí (Phần 1) - Lần đầu bỏ nhà đi bụi và c�
 author: Dương Tùng Anh
 description: Hành trình đi bụi đầy khó khăn hiểm trở và cái kết ngọt ngào :v
 draft: false
-featured: true
+featured: false
 tags:
   - Chuyện đời
   - Hà Nội Chu Du Kí
