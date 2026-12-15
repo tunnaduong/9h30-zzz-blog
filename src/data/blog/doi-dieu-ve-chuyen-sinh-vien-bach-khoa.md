@@ -1,10 +1,11 @@
 ---
 title: Đôi điều về chuyện sinh viên Bách Khoa
 author: Dương Tùng Anh
-description: Tùng và những suy nghĩ miên man của anh ấy về sinh viên Bách
-  Khoa... (Ý kiến hơi chủ quan một chút.)
+description: >-
+  Tùng và những suy nghĩ miên man của anh ấy về sinh viên Bách Khoa... (Ý kiến
+  hơi chủ quan một chút.)
 draft: false
-featured: true
+featured: false
 tags:
   - Chuyện đời
   - Tâm sự mỏng
